@@ -1,0 +1,14 @@
+python.exe -m pip install --upgrade pip polars PyQt6 pyinstaller openpyxl fastexcel xlsxwriter
+
+
+
+
+pip cache purge
+
+
+
+pyinstaller -y --clean -D -n "EGS AI Tool" -d all --optimize 2 --noupx -w main.py --exclude-module pyinstaller -i joke.ico --exclude-module pyinstaller-hooks-contrib --exclude-module pip
+
+
+
+pyinstaller -y --clean -D -w -n "EGS AI Tool" -i "joke.ico" --optimize 2 --noupx --hidden-import polars --hidden-import fastexcel --hidden-import openpyxl --hidden-import xlsxwriter --hidden-import PyQt6 --exclude-module pyinstaller --exclude-module pyinstaller-hooks-contrib --exclude-module pip --exclude-module setuptools --exclude-module altgraph --exclude-module packaging --exclude-module tkinter --exclude-module unittest --exclude-module pydoc --exclude-module pdb --collect-all fastexcel main.py

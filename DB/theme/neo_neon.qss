@@ -1,0 +1,442 @@
+/*
+   Neo Neon Theme — PyQt6 QSS
+   Palette:
+     - Base background: #06040d
+     - Surface: rgba(12,12,24,0.95)
+     - Primary neon: #19f3ff
+     - Secondary neon: #ff2df9
+     - Accent: #8bff61
+     - Warning: #ff9f43
+   Idea:
+     Minimal dark foundation with floating translucent panels, neon strokes,
+     soft blurs and pseudo-animated states (hover/pressed/focus). All widgets
+     share glow rings to simulate motion. Tuned for frameless desktop apps.
+*/
+
+/* Global helpers */
+* {
+    font-family: "Segoe UI", "Cairo", "Roboto", "Inter";
+    font-size: 11pt;
+    color: #ecf6ff;
+}
+
+QWidget {
+    background-color: #06040d;
+    color: #ecf6ff;
+}
+
+QWidget[withAccent="true"] {
+    background-color: rgba(9, 11, 26, 0.95);
+    border: 1px solid rgba(25, 243, 255, 0.35);
+}
+
+/* Shared card surface */
+.NeoCard {
+    background-color: rgba(14, 16, 34, 0.92);
+    border-radius: 14px;
+    border: 1px solid rgba(25, 243, 255, 0.25);
+}
+
+/* ----- Labels ----- */
+QLabel {
+    background: transparent;
+    color: #c7ddff;
+    letter-spacing: 0.4px;
+}
+
+QLabel[role="title"] {
+    font-size: 18pt;
+    font-weight: 600;
+    color: #19f3ff;
+}
+
+QLabel:disabled {
+    color: rgba(255, 255, 255, 0.25);
+}
+
+/* ----- Tooltips ----- */
+QToolTip {
+    background-color: rgba(18, 17, 38, 0.95);
+    color: #19f3ff;
+    border: 1px solid rgba(25, 243, 255, 0.45);
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+/* ----- Buttons ----- */
+QPushButton,
+QToolButton {
+    background-color: rgba(18, 24, 48, 0.85);
+    border: 1px solid rgba(25, 243, 255, 0.35);
+    border-radius: 12px;
+    padding: 7px 14px;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    qproperty-iconSize: 18px;
+}
+
+QPushButton:hover,
+QToolButton:hover {
+    background-color: rgba(25, 243, 255, 0.08);
+    border-color: rgba(25, 243, 255, 0.75);
+    box-shadow: 0 0 18px rgba(25, 243, 255, 0.45);
+}
+
+QPushButton:pressed,
+QToolButton:pressed {
+    background-color: rgba(25, 243, 255, 0.15);
+    border-color: rgba(255, 45, 249, 0.65);
+    color: #ffffff;
+}
+
+QPushButton:disabled,
+QToolButton:disabled {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/* Floating circular buttons */
+QPushButton[variant="pill"],
+QToolButton[variant="pill"] {
+    border-radius: 999px;
+    padding: 10px 18px;
+}
+
+/* ----- Line edit / text inputs ----- */
+QLineEdit,
+QPlainTextEdit,
+QTextEdit {
+    background-color: rgba(12, 14, 28, 0.88);
+    border: 1px solid rgba(25, 243, 255, 0.25);
+    border-radius: 10px;
+    padding: 6px 10px;
+    selection-background-color: rgba(25, 243, 255, 0.35);
+    selection-color: #0f1018;
+}
+
+QLineEdit:focus,
+QPlainTextEdit:focus,
+QTextEdit:focus {
+    border-color: rgba(255, 45, 249, 0.65);
+    background-color: rgba(11, 18, 40, 0.95);
+    box-shadow: 0 0 18px rgba(255, 45, 249, 0.25);
+}
+
+QLineEdit:disabled,
+QPlainTextEdit:disabled,
+QTextEdit:disabled {
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/* ----- ComboBox & spin boxes ----- */
+QComboBox,
+QSpinBox,
+QDoubleSpinBox,
+QDateEdit,
+QTimeEdit,
+QDateTimeEdit {
+    background-color: rgba(12, 14, 28, 0.92);
+    border: 1px solid rgba(25, 243, 255, 0.35);
+    border-radius: 10px;
+    padding: 6px 30px 6px 12px;
+    color: #e0f7ff;
+}
+
+QComboBox::drop-down,
+QSpinBox::up-button,
+QSpinBox::down-button,
+QDoubleSpinBox::up-button,
+QDoubleSpinBox::down-button,
+QDateEdit::drop-down,
+QTimeEdit::drop-down,
+QDateTimeEdit::drop-down {
+    border: 0;
+    width: 22px;
+    background-color: transparent;
+}
+
+QComboBox::down-arrow,
+QSpinBox::up-arrow,
+QSpinBox::down-arrow,
+QDoubleSpinBox::up-arrow,
+QDoubleSpinBox::down-arrow,
+QDateEdit::down-arrow,
+QTimeEdit::down-arrow,
+QDateTimeEdit::down-arrow {
+    image: none;
+    border: none;
+    width: 10px;
+    height: 10px;
+    background: radial-gradient(circle, #19f3ff 30%, transparent 60%);
+}
+
+QComboBox QAbstractItemView {
+    background-color: rgba(9, 10, 24, 0.98);
+    border: 1px solid rgba(25, 243, 255, 0.25);
+    color: #f8feff;
+    selection-background-color: rgba(255, 45, 249, 0.35);
+}
+
+/* ----- Checkbox & radio ----- */
+QCheckBox,
+QRadioButton {
+    spacing: 6px;
+    color: #dee9ff;
+    font-weight: 500;
+}
+
+QCheckBox::indicator,
+QRadioButton::indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    border: 1px solid rgba(25, 243, 255, 0.6);
+    background-color: rgba(12, 14, 28, 0.85);
+}
+
+QCheckBox::indicator:checked {
+    background: radial-gradient(circle at center, #19f3ff 0%, #19f3ff 35%, transparent 70%);
+    border-color: rgba(255, 45, 249, 0.9);
+}
+
+QRadioButton::indicator {
+    border-radius: 12px;
+}
+
+QRadioButton::indicator:checked {
+    background: radial-gradient(circle, #ff2df9 20%, rgba(255, 45, 249, 0.15) 70%);
+    border-color: rgba(25, 243, 255, 0.85);
+}
+
+/* ----- GroupBox ----- */
+QGroupBox {
+    border: 1px solid rgba(25, 243, 255, 0.2);
+    border-radius: 12px;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: rgba(12, 14, 32, 0.85);
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 12px;
+    margin-top: -10px;
+    background-color: rgba(6, 4, 13, 0.0);
+    color: #19f3ff;
+    font-weight: 600;
+}
+
+/* ----- Tabs ----- */
+QTabWidget::pane {
+    border: 1px solid rgba(25, 243, 255, 0.2);
+    border-radius: 12px;
+    padding: 10px;
+    background-color: rgba(8, 8, 20, 0.85);
+}
+
+QTabBar::tab {
+    background-color: rgba(10, 12, 26, 0.85);
+    border: 1px solid transparent;
+    border-radius: 16px;
+    padding: 8px 18px;
+    margin: 2px;
+    letter-spacing: 0.3px;
+}
+
+QTabBar::tab:selected {
+    background-color: rgba(25, 243, 255, 0.12);
+    border-color: rgba(25, 243, 255, 0.7);
+    color: #19f3ff;
+    box-shadow: 0 0 16px rgba(25, 243, 255, 0.4);
+}
+
+QTabBar::tab:hover:!selected {
+    color: #ff2df9;
+    border-color: rgba(255, 45, 249, 0.45);
+}
+
+/* ----- Tables & lists ----- */
+QTableView,
+QTreeView,
+QListView,
+QListWidget {
+    background-color: rgba(9, 10, 24, 0.95);
+    border: 1px solid rgba(25, 243, 255, 0.25);
+    border-radius: 12px;
+    gridline-color: rgba(25, 243, 255, 0.15);
+    selection-background-color: rgba(255, 45, 249, 0.15);
+    selection-color: #ffffff;
+    alternate-background-color: rgba(14, 14, 34, 0.8);
+}
+
+QHeaderView::section {
+    background-color: rgba(14, 14, 32, 1);
+    color: #bff9ff;
+    padding: 6px;
+    border: none;
+    border-bottom: 1px solid rgba(25, 243, 255, 0.25);
+}
+
+QTableCornerButton::section {
+    background-color: rgba(14, 14, 32, 1);
+    border: none;
+}
+
+/* Cells glow */
+QTableView::item:hover,
+QTreeView::item:hover,
+QListWidget::item:hover {
+    background-color: rgba(25, 243, 255, 0.08);
+    border: none;
+}
+
+/* ----- Scrollbars ----- */
+QScrollBar:vertical,
+QScrollBar:horizontal {
+    background: transparent;
+    border: none;
+    margin: 12px;
+}
+
+QScrollBar::handle {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(25, 243, 255, 0.35),
+                                stop:1 rgba(255, 45, 249, 0.35));
+    border-radius: 12px;
+    min-height: 28px;
+    min-width: 28px;
+}
+
+QScrollBar::handle:hover {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 rgba(25, 243, 255, 0.65),
+                                stop:1 rgba(255, 45, 249, 0.65));
+}
+
+QScrollBar::add-line,
+QScrollBar::sub-line,
+QScrollBar::add-page,
+QScrollBar::sub-page {
+    background: transparent;
+    border: none;
+}
+
+/* ----- Slider ----- */
+QSlider::groove:horizontal,
+QSlider::groove:vertical {
+    background: rgba(255, 255, 255, 0.04);
+    height: 6px;
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal,
+QSlider::handle:vertical {
+    background: radial-gradient(circle, rgba(25, 243, 255, 0.85), rgba(25, 243, 255, 0.2));
+    border: 1px solid rgba(25, 243, 255, 0.8);
+    width: 18px;
+    height: 18px;
+    margin: -6px 0;
+    border-radius: 9px;
+}
+
+QSlider::handle:hover {
+    box-shadow: 0 0 12px rgba(25, 243, 255, 0.65);
+}
+
+/* ----- Progress bar ----- */
+QProgressBar {
+    background-color: rgba(8, 8, 20, 0.9);
+    color: #19f3ff;
+    border-radius: 12px;
+    border: 1px solid rgba(25, 243, 255, 0.25);
+    text-align: center;
+}
+
+QProgressBar::chunk {
+    border-radius: 12px;
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:1,
+                                stop:0 #19f3ff,
+                                stop:0.5 #ff2df9,
+                                stop:1 #8bff61);
+}
+
+/* ----- Calendar ----- */
+QCalendarWidget QWidget {
+    alternate-background-color: rgba(12, 14, 28, 0.9);
+}
+
+QCalendarWidget QToolButton {
+    background-color: rgba(10, 12, 26, 0.9);
+    border-radius: 10px;
+}
+
+/* ----- Menu bar ----- */
+QMenuBar {
+    background-color: rgba(7, 7, 17, 0.9);
+    border: none;
+}
+
+QMenuBar::item {
+    padding: 6px 14px;
+    border-radius: 10px;
+}
+
+QMenuBar::item:selected {
+    background-color: rgba(25, 243, 255, 0.15);
+    color: #19f3ff;
+}
+
+/* ----- Menu ----- */
+QMenu {
+    background-color: rgba(9, 9, 22, 0.98);
+    border: 1px solid rgba(25, 243, 255, 0.35);
+    padding: 6px;
+}
+
+QMenu::item {
+    padding: 6px 18px;
+    border-radius: 10px;
+}
+
+QMenu::item:selected {
+    background-color: rgba(255, 45, 249, 0.25);
+}
+
+QMenu::separator {
+    height: 1px;
+    margin: 6px 0;
+    background-color: rgba(25, 243, 255, 0.35);
+}
+
+/* ----- Status bar ----- */
+QStatusBar {
+    background-color: rgba(4, 5, 12, 0.95);
+    border-top: 1px solid rgba(25, 243, 255, 0.35);
+}
+
+QStatusBar::item {
+    border: none;
+    color: #8bff61;
+}
+
+/* ----- List badges ----- */
+QListWidget::item:selected {
+    border-left: 3px solid #19f3ff;
+}
+
+/* ----- Frames / Splitters ----- */
+QFrame#Separator {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+QSplitter::handle {
+    background: rgba(25, 243, 255, 0.12);
+    border-radius: 4px;
+}
+
+QSplitter::handle:hover {
+    background: rgba(255, 45, 249, 0.35);
+}
+

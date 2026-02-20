@@ -1,0 +1,354 @@
+/* 
+   Modern Dark Theme for PyQt6 
+   Designed for a professional, sleek, and animated feel.
+*/
+
+/* --- Global Widget Styling --- */
+QWidget {
+    background-color: #1e1e2e; /* Deep dark blue-grey */
+    color: #cdd6f4; /* Soft white text */
+    font-family: "Segoe UI", sans-serif;
+    font-size:8pt;
+    selection-background-color: #89b4fa; /* Soft blue selection */
+    selection-color: #1e1e2e;
+}
+
+/* --- Main Window & Dialogs --- */
+QMainWindow, QDialog {
+    background-color: #1e1e2e;
+}
+
+/* --- Tooltips --- */
+QToolTip {
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+/* --- Push Buttons --- */
+QPushButton {
+    background-color: #313244; /* Surface 0 */
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-weight: bold;
+    /* "Animation" via hover/pressed states */
+}
+
+QPushButton:hover {
+    background-color: #45475a; /* Surface 1 */
+    border: 1px solid #585b70;
+    color: #ffffff;
+}
+
+QPushButton:pressed {
+    background-color: #89b4fa; /* Blue accent */
+    color: #1e1e2e;
+    border: 1px solid #89b4fa;
+}
+
+QPushButton:disabled {
+    background-color: #181825;
+    color: #6c7086;
+    border: 1px solid #313244;
+}
+
+/* --- Line Edits & Text Inputs --- */
+QLineEdit, QTextEdit, QPlainTextEdit, QSpinBox, QDoubleSpinBox, QDateEdit, QTimeEdit, QDateTimeEdit {
+    background-color: #181825; /* Darker background for inputs */
+    color: #cdd6f4;
+    border: 2px solid #313244;
+    border-radius: 6px;
+    padding: 4px;
+    selection-background-color: #89b4fa;
+}
+
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateEdit:focus, QTimeEdit:focus, QDateTimeEdit:focus {
+    border: 2px solid #89b4fa; /* Focus highlight */
+    background-color: #1e1e2e;
+}
+
+QLineEdit:hover, QTextEdit:hover, QPlainTextEdit:hover {
+    border: 2px solid #585b70;
+}
+
+/* --- Labels --- */
+QLabel {
+    color: #cdd6f4;
+    background-color: transparent;
+    border: none;
+}
+
+/* --- Group Box --- */
+QGroupBox {
+    border: 2px solid #45475a;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    color: #89b4fa; /* Accent color for title */
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    padding: 0 10px;
+    background-color: #1e1e2e; /* Match background to hide border behind text */
+}
+
+/* --- Scroll Bars --- */
+QScrollBar:vertical {
+    border: none;
+    background: #181825;
+    width: 10px;
+    margin: 0px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical {
+    background: #45475a;
+    min-height: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #585b70;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    border: none;
+    background: #181825;
+    height: 10px;
+    margin: 0px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #45475a;
+    min-width: 20px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background: #585b70;
+}
+
+QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* --- Tab Widget --- */
+QTabWidget::pane {
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    background-color: #1e1e2e;
+}
+
+QTabBar::tab {
+    background-color: #181825;
+    color: #a6adc8;
+    border: 1px solid #313244;
+    border-bottom-color: #45475a; /* Blend with pane */
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+QTabBar::tab:selected {
+    background-color: #1e1e2e;
+    color: #89b4fa; /* Accent color for active tab */
+    border-bottom-color: #1e1e2e; /* Hide bottom border to merge with pane */
+    font-weight: bold;
+}
+
+/* --- Combo Box --- */
+QComboBox {
+    background-color: #313244;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    padding: 4px 10px;
+    color: #cdd6f4;
+}
+
+QComboBox:hover {
+    border: 1px solid #585b70;
+    background-color: #45475a;
+}
+
+QComboBox:on { /* Shift text when menu is open */
+    padding-top: 3px;
+    padding-left: 4px;
+}
+
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: top right;
+    width: 20px;
+    border-left-width: 0px;
+    border-top-right-radius: 6px;
+    border-bottom-right-radius: 6px;
+}
+
+QComboBox::down-arrow {
+    image: url(none); /* Remove default arrow if you don't have an icon, or use a unicode char */
+    border-left: 2px solid transparent;
+    border-right: 2px solid transparent;
+    border-top: 5px solid #cdd6f4; /* CSS Triangle */
+    width: 0;
+    height: 0;
+    margin-right: 5px;
+}
+
+QComboBox QAbstractItemView {
+    border: 1px solid #45475a;
+    selection-background-color: #89b4fa;
+    selection-color: #1e1e2e;
+    background-color: #1e1e2e;
+    outline: none;
+}
+
+/* --- List & Table Widgets --- */
+QListWidget, QTableWidget, QTableView, QTreeWidget {
+    background-color: #181825;
+    border: 1px solid #313244;
+    border-radius: 6px;
+    gridline-color: #313244;
+    color: #cdd6f4;
+}
+
+QListWidget::item, QTableWidget::item, QTreeWidget::item {
+    padding: 5px;
+    border-bottom: 1px solid #1e1e2e;
+    font-size:5pt;
+}
+
+QListWidget::item:hover, QTableWidget::item:hover, QTreeWidget::item:hover {
+    background-color: #313244;
+}
+
+QListWidget::item:selected, QTableWidget::item:selected, QTreeWidget::item:selected {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+    border-radius: 4px;
+}
+
+QHeaderView::section {
+    background-color: #313244;
+    color: #cdd6f4;
+    padding: 5px;
+    border: 1px solid #1e1e2e;
+    font-weight: bold;
+}
+
+/* --- Progress Bar --- */
+QProgressBar {
+    border: 1px solid #45475a;
+    border-radius: 6px;
+    text-align: center;
+    background-color: #181825;
+    color: #cdd6f4;
+}
+
+QProgressBar::chunk {
+    background-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 #89b4fa, stop:1 #b4befe);
+    border-radius: 5px;
+}
+
+/* --- Sliders --- */
+QSlider::groove:horizontal {
+    border: 1px solid #313244;
+    height: 8px;
+    background: #181825;
+    margin: 2px 0;
+    border-radius: 4px;
+}
+
+QSlider::handle:horizontal {
+    background: #89b4fa;
+    border: 1px solid #89b4fa;
+    width: 18px;
+    height: 18px;
+    margin: -5px 0;
+    border-radius: 9px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: #b4befe;
+}
+
+/* --- Checkboxes & Radio Buttons --- */
+QCheckBox, QRadioButton {
+    spacing: 5px;
+    color: #cdd6f4;
+}
+
+QCheckBox::indicator, QRadioButton::indicator {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #45475a;
+    border-radius: 4px; /* 9px for radio to make it round */
+    background: #181825;
+}
+
+QRadioButton::indicator {
+    border-radius: 10px;
+}
+
+QCheckBox::indicator:hover, QRadioButton::indicator:hover {
+    border-color: #89b4fa;
+}
+
+QCheckBox::indicator:checked {
+    background-color: #89b4fa;
+    border-color: #89b4fa;
+    /* You can add an image here for the checkmark if you have one */
+}
+
+QRadioButton::indicator:checked {
+    background-color: #89b4fa;
+    border-color: #89b4fa;
+}
+
+/* --- Menu Bar --- */
+QMenuBar {
+    background-color: #181825;
+    color: #cdd6f4;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 5px 10px;
+}
+
+QMenuBar::item:selected {
+    background-color: #313244;
+    border-radius: 4px;
+}
+
+QMenu {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    border-radius: 6px;
+}
+
+QMenu::item {
+    padding: 5px 20px;
+}
+
+QMenu::item:selected {
+    background-color: #89b4fa;
+    color: #1e1e2e;
+}

@@ -1,0 +1,14 @@
+Date,Premises,Segment,PT User,ACD ID,Name,G,Queue,Language,Batch,Citrix UID,Date of Join,Certified Date,Go Live Date,Team Leader,Supervisor,Manager,Shift,HC,Staff ID,Operation Date,Serial
+01/02/2026,WFO,POM,PT104681,14183,Ahmed Mostafa Mohamed Mostafa,M,RCB,ENG,Internal Transferred,mmostafa32,01/06/2023,11/02/2024,12/02/2024,Shrouk Ashraf,Islam Hany,Islam Hany,08:00,-,-,-,46054_14183
+01/02/2026,WFO,POM,PT99209,52915,Kholoud Mohamed Ismail El Sargany,F,RCB,ENG,Internal Transferred,melsargany,11/09/2022,16/10/2022,17/10/2022,Moustafa Samir,Islam Hany,Islam Hany,08:00,-,-,-,46054_52915
+01/02/2026,WFO,POM,PT117681,13344,Mahmoud Saber Zanata Abdelmenam,M,RCB,ENG,Batch 34,sabdelmonem,19/08/2024,19/11/2024,20/11/2024,Moustafa Samir,Islam Hany,Islam Hany,09:00,-,-,-,46054_13344
+01/02/2026,WFO,POM,PT113601,14004,Rana Sharaf Elghareeb,F,Blended,ENG,Batch 31,shelghareeb,29/03/2024,25/06/2024,26/06/2024,Rawan El Demerdash,Ibrahim Mohamed,Mostafa Nagah,OFF,-,-,-,46054_14004
+01/02/2026,WFO,POM,PT115528,52668,Hajer Alaaeldein Ali,F,Blended,ENG,Batch 33,hajali,27/05/2024,28/08/2024,29/08/2024,Youssef Gamil,Moomen Mohamed,Mostafa Nagah,OFF,-,-,-,46054_52668
+01/02/2026,WFO,POM,PT97011,14080,Nehal Zakria Abd El Latef Ibrahim,F,Blended,ENG,Internal Transferred,zakibrahim,05/05/2022,20/07/2022,21/07/2022,Youssef Gamil,Moomen Mohamed,Mostafa Nagah,09:00,-,-,-,46054_14080
+01/02/2026,WFO,POM,PT105452,52270,Rodina Abdullah Ibrahim Abdullah,F,Blended,ENG,Internal Transfer 101,abdullabdullah,22/06/2023,16/12/2024,17/12/2024,Youssef Gamil,Moomen Mohamed,Mostafa Nagah,09:00,-,-,-,46054_52270
+01/02/2026,WFO,POM,PT105283,52169,Heba Ibrahim Sayed,F,Blended,EN,Internal Transfer,ibrahafifi,-,06/08/2023,07/08/2023,Rawan El Demerdash,Ibrahim Mohamed,Mostafa Nagah,09:00,-,-,-,46054_52169
+01/02/2026,WFO,POM,PT114404,14529,Mariam Atef Wasfy,F,RCB,ENG,Batch 32,awasfy,25/04/2024,24/07/2024,25/07/2024,Moustafa Samir,Islam Hany,Islam Hany,Maternity,-,-,-,46054_14529
+01/02/2026,WFO,POM,PT102142,22532,Mohamed Ashraf Youssef Kamel,M,Blended,EN,Batch 39,ashkamel,14/04/2025,-,-,Yousra Soliman,Islam Hany,Mostafa Nagah,OFF,-,-,-,46054_22532
+01/02/2026,WFO,POM,PT114340,14727,Nada Hassan Mohamed Abdelrazik,F,RCB,ENG,Internal Transfer 101,habdelrazik,03/05/2024,16/12/2024,17/12/2024,Shrouk Ashraf,Islam Hany,Islam Hany,08:00,-,-,-,46054_14727
+01/02/2026,WFO,POM,PT134996,52319,Romany Morkos Romany,M,Blended,EN,Evolve 40,mromany,19/05/2025,04/09/2025,05/09/2025,Yousra Soliman,Islam Hany,Mostafa Nagah,09:00,-,-,-,46054_52319
+
