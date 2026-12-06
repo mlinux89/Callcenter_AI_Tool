@@ -1,3 +1,5 @@
+## deprecated
+
 # Callcenter_AI_Tool_Desktop
 Thrilled to share a open source project I’ve been building: A comprehensive Call Center Management(MLinux WF AI Tool) Desktop Application, developed entirely in Python!
 One of the biggest challenges in corporate IT environments is the strict restriction on local database installations. To bypass this bottleneck without sacrificing performance, I engineered this tool to operate at lightning speed without requiring any database setup, leveraging the power of polars and fastexcel.
